@@ -1,0 +1,243 @@
+image,true_class,predicted_class,confidence
+Y1.jpg,yes,no,0.601
+Y10.jpg,yes,no,0.7483
+Y100.JPG,yes,no,0.7763
+Y101.jpg,yes,no,0.7264
+Y102.jpg,yes,no,0.6766
+Y103.jpg,yes,no,0.7542
+Y104.jpg,yes,no,0.7861
+Y105.jpg,yes,no,0.6318
+Y106.jpg,yes,no,0.6649
+Y107.jpg,yes,no,0.5936
+Y108.jpg,yes,no,0.584
+Y109.JPG,yes,no,0.6025
+Y11.jpg,yes,no,0.6473
+Y111.JPG,yes,no,0.7194
+Y112.JPG,yes,no,0.7847
+Y113.JPG,yes,no,0.637
+Y114.JPG,yes,no,0.6141
+Y115.JPG,yes,yes,0.6014
+Y116.JPG,yes,no,0.5091
+Y117.JPG,yes,no,0.6375
+Y12.jpg,yes,no,0.6494
+Y120.JPG,yes,yes,0.5633
+Y13.jpg,yes,no,0.7231
+Y14.jpg,yes,no,0.8205
+Y146.JPG,yes,no,0.6492
+Y147.JPG,yes,yes,0.5144
+Y148.JPG,yes,no,0.7196
+Y15.jpg,yes,no,0.7086
+Y153.jpg,yes,no,0.5971
+Y154.jpg,yes,no,0.5483
+Y156.JPG,yes,no,0.6608
+Y157.JPG,yes,yes,0.6159
+Y158.JPG,yes,no,0.8078
+Y159.JPG,yes,no,0.6765
+Y16.JPG,yes,no,0.7151
+Y160.JPG,yes,no,0.5091
+Y161.JPG,yes,no,0.5804
+Y162.jpg,yes,no,0.584
+Y163.JPG,yes,no,0.637
+Y164.JPG,yes,no,0.7165
+Y165.JPG,yes,yes,0.5443
+Y166.JPG,yes,no,0.7251
+Y167.JPG,yes,no,0.6301
+Y168.jpg,yes,no,0.8988
+Y169.jpg,yes,no,0.7231
+Y17.jpg,yes,no,0.8205
+Y170.JPG,yes,no,0.7294
+Y18.JPG,yes,no,0.5722
+Y181.jpg,yes,no,0.7086
+Y182.JPG,yes,no,0.8035
+Y184.JPG,yes,yes,0.5073
+Y185.jpg,yes,no,0.7343
+Y186.jpg,yes,no,0.6548
+Y187.jpg,yes,yes,0.5626
+Y188.jpg,yes,no,0.7653
+Y19.JPG,yes,no,0.6565
+Y192.JPG,yes,no,0.8418
+Y193.JPG,yes,no,0.5789
+Y194.jpg,yes,no,0.5155
+Y195.JPG,yes,no,0.5333
+Y2.jpg,yes,no,0.6763
+Y20.jpg,yes,no,0.582
+Y21.jpg,yes,no,0.5402
+Y22.jpg,yes,no,0.8829
+Y23.JPG,yes,yes,0.635
+Y24.jpg,yes,no,0.8047
+Y242.JPG,yes,no,0.503
+Y244.JPG,yes,no,0.8666
+Y245.jpg,yes,no,0.5997
+Y246.JPG,yes,no,0.6438
+Y247.JPG,yes,no,0.6546
+Y249.JPG,yes,no,0.5603
+Y25.jpg,yes,no,0.741
+Y250.jpg,yes,no,0.7864
+Y251.JPG,yes,yes,0.5
+Y252.jpg,yes,yes,0.5905
+Y253.JPG,yes,no,0.5792
+Y254.jpg,yes,no,0.6192
+Y255.JPG,yes,no,0.7149
+Y256.JPG,yes,no,0.5105
+Y257.jpg,yes,no,0.6739
+Y258.JPG,yes,no,0.6554
+Y259.JPG,yes,no,0.5909
+Y26.jpg,yes,no,0.5452
+Y27.jpg,yes,no,0.5414
+Y28.jpg,yes,no,0.7107
+Y29.jpg,yes,no,0.6331
+Y3.jpg,yes,no,0.7285
+Y31.jpg,yes,no,0.5656
+Y32.jpg,yes,yes,0.5307
+Y33.jpg,yes,no,0.5936
+Y34.jpg,yes,no,0.7086
+Y35.jpg,yes,no,0.6897
+Y36.JPG,yes,no,0.6855
+Y37.jpg,yes,no,0.7483
+Y38.jpg,yes,no,0.818
+Y39.jpg,yes,yes,0.5202
+Y4.jpg,yes,yes,0.6507
+Y40.JPG,yes,no,0.7441
+Y41.jpg,yes,no,0.6135
+Y42.jpg,yes,no,0.6977
+Y44.JPG,yes,no,0.6155
+Y45.JPG,yes,yes,0.5597
+Y46.jpg,yes,no,0.8289
+Y47.JPG,yes,no,0.8385
+Y49.JPG,yes,no,0.7618
+Y50.JPG,yes,yes,0.5006
+Y51.jpg,yes,no,0.6846
+Y52.jpg,yes,no,0.6519
+Y53.jpg,yes,no,0.6607
+Y54.jpg,yes,no,0.818
+Y55.jpg,yes,no,0.7603
+Y56.jpg,yes,yes,0.5136
+Y58.JPG,yes,no,0.736
+Y59.JPG,yes,no,0.6472
+Y6.jpg,yes,no,0.6473
+Y60.jpg,yes,no,0.7439
+Y61.jpg,yes,no,0.5816
+Y62.jpg,yes,no,0.5656
+Y65.JPG,yes,no,0.5876
+Y66.JPG,yes,yes,0.552
+Y67.JPG,yes,no,0.7447
+Y69.jpg,yes,no,0.741
+Y7.jpg,yes,no,0.6332
+Y70.jpg,yes,no,0.818
+Y71.JPG,yes,no,0.5451
+Y73.jpg,yes,no,0.8097
+Y74.jpg,yes,no,0.7603
+Y75.JPG,yes,no,0.6966
+Y76.jpg,yes,no,0.7252
+Y77.jpg,yes,no,0.5874
+Y78.jpg,yes,no,0.6093
+Y79.jpg,yes,no,0.5483
+Y8.jpg,yes,no,0.6882
+Y81.jpg,yes,no,0.7523
+Y82.jpg,yes,no,0.6964
+Y85.JPG,yes,no,0.6902
+Y86.JPG,yes,no,0.7028
+Y89.JPG,yes,yes,0.616
+Y9.jpg,yes,no,0.7008
+Y90.jpg,yes,yes,0.6169
+Y91.jpg,yes,no,0.564
+Y92.jpg,yes,no,0.5074
+Y92.png,yes,no,0.585
+Y95.jpg,yes,no,0.6064
+Y96.jpg,yes,no,0.5187
+Y97.JPG,yes,yes,0.5344
+Y98.JPG,yes,no,0.5652
+Y99.JPG,yes,no,0.641
+1 no.jpeg,no,no,0.6206
+10 no.jpg,no,yes,0.7393
+11 no.jpg,no,no,0.6657
+12 no.jpg,no,yes,0.5158
+13 no.jpg,no,no,0.8331
+14 no.jpg,no,yes,0.5317
+15 no.jpg,no,no,0.6787
+17 no.jpg,no,yes,0.5926
+18 no.jpg,no,no,0.6777
+19 no.jpg,no,yes,0.7749
+2 no.jpeg,no,no,0.7184
+20 no.jpg,no,no,0.5209
+21 no.jpg,no,no,0.5226
+22 no.jpg,no,no,0.5384
+23 no.jpg,no,no,0.6486
+24 no.jpg,no,no,0.5934
+25 no.jpg,no,yes,0.643
+26 no.jpg,no,no,0.6472
+27 no.jpg,no,yes,0.5926
+28 no.jpg,no,no,0.682
+29 no.jpg,no,no,0.5553
+3 no.jpg,no,no,0.567
+30 no.jpg,no,no,0.9218
+31 no.jpg,no,no,0.5609
+32 no.jpg,no,no,0.7042
+33 no.jpg,no,no,0.5174
+34 no.jpg,no,no,0.6887
+35 no.jpg,no,yes,0.5792
+36 no.jpg,no,no,0.6454
+37 no.jpg,no,no,0.5881
+38 no.jpg,no,no,0.5019
+4 no.jpg,no,no,0.5808
+40 no.jpg,no,yes,0.5791
+41 no.jpg,no,yes,0.5791
+42 no.jpg,no,no,0.8331
+43 no.jpg,no,no,0.6734
+44no.jpg,no,no,0.7274
+45 no.jpg,no,yes,0.5036
+46 no.jpg,no,yes,0.6479
+48 no.jpeg,no,no,0.5605
+49 no.jpg,no,no,0.5251
+5 no.jpg,no,yes,0.5027
+50 no.jpg,no,yes,0.5103
+6 no.jpg,no,no,0.8024
+7 no.jpg,no,yes,0.5772
+9 no.jpg,no,yes,0.7393
+N1.JPG,no,no,0.6967
+N11.jpg,no,no,0.6774
+N16.jpg,no,no,0.6079
+N17.jpg,no,no,0.689
+N19.JPG,no,yes,0.6657
+N2.JPG,no,no,0.5336
+N20.JPG,no,no,0.525
+N21.jpg,no,no,0.6802
+N22.JPG,no,yes,0.5342
+N26.JPG,no,no,0.5394
+N3.jpg,no,no,0.5573
+N5.jpg,no,no,0.5808
+N6.jpg,no,yes,0.6484
+no 1.jpg,no,no,0.5251
+no 10.jpg,no,no,0.6407
+no 100.jpg,no,yes,0.5829
+no 2.jpg,no,yes,0.5582
+no 3.jpg,no,yes,0.5843
+no 4.jpg,no,no,0.5573
+no 5.jpeg,no,no,0.5703
+no 6.jpg,no,no,0.5035
+no 7.jpeg,no,no,0.5591
+no 8.jpg,no,no,0.7835
+no 89.jpg,no,yes,0.6496
+no 9.png,no,no,0.7082
+no 90.jpg,no,yes,0.5103
+no 91.jpeg,no,no,0.5941
+no 92.jpg,no,no,0.6212
+no 923.jpg,no,yes,0.5316
+no 94.jpg,no,no,0.6206
+no 95.jpg,no,no,0.7213
+no 96.jpg,no,yes,0.7064
+no 97.jpg,no,no,0.6278
+no 99.jpg,no,no,0.6369
+no.jpg,no,no,0.518
+No11.jpg,no,no,0.5591
+No12.jpg,no,no,0.61
+No13.jpg,no,yes,0.7503
+No14.jpg,no,no,0.7456
+No15.jpg,no,yes,0.5778
+No16.jpg,no,no,0.7454
+No17.jpg,no,yes,0.5778
+No18.jpg,no,yes,0.7619
+No19.jpg,no,no,0.5942
+No20.jpg,no,no,0.6495
+No21.jpg,no,yes,0.5858
+No22.jpg,no,yes,0.5435
